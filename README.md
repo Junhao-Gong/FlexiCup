@@ -180,7 +180,7 @@ python train.py --config configs/flexicup_config.yaml
 
 - **Research Paper**: `PDF/paper.pdf`
 - **Tutorial**: `TUTORIAL.pdf` - Complete fabrication and deployment guide
-- **Companion Website**: `index.html` (view at https://jump-howl.github.io/FlexiCup/)
+- **Companion Website**: `index.html` (view at https://flexicup.junhaogong.top/)
 - **Hardware README**: `Hardware/README.md`
 - **Software README**: `Software/diffusion_policies/README.md`
 
